@@ -4,13 +4,12 @@ using UnityEngine.SceneManagement;
 
 namespace QuickBayAccess;
 
-// TODO - adjust the plugin guid as needed
-[BepInAutoPlugin(id: "io.github.failssafe.quickbayaccess")]
+[BepInAutoPlugin(id: "failssafe.quickbayaccess")]
 public partial class QuickBayAccessPlugin : BaseUnityPlugin
 {
     private void Awake()
     {
-        // Put your initialization logic here
+        SceneManager.sceneLoaded += OnRoomLoaded;
         Logger.LogInfo($"Plugin {Name} ({Id}) has loaded!");
     }
     private void OnRoomLoaded(Scene room, LoadSceneMode mode)
