@@ -1,2 +1,3 @@
-# Silksong.QuickBayAccess
-A mod that removes the one-way wall next to Pharloom Bay
+# Silksong Quick Bay Access
+This basically deletes the one way wall preventing access to Pharloom Bay from Bilewater.
+I made this so we can have DLC content in bingo. :)
