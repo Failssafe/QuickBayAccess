@@ -24,4 +24,18 @@ public partial class QuickBayAccessPlugin : BaseUnityPlugin
             RemoveObject(room, "One Way Wall");
         }
     }
+    private void RemoveObject(Scene room, string targetName)
+    {
+        int removed =0;
+        foreach (GameObject root in room.GetRootGameObjects())
+        {
+            foreach (Transform item in root.GetComponentsInChildren<Transform>(true))
+            {
+                if (item.name == targetName)
+                {
+                    Destroy(item.gameObject);
+                }
+            }
+        }
+    }
 }
