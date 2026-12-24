@@ -1,4 +1,6 @@
 using BepInEx;
+using UnityEngine;
+using UnityEngine.SceneManagement;
 
 namespace QuickBayAccess;
 
@@ -10,5 +12,16 @@ public partial class QuickBayAccessPlugin : BaseUnityPlugin
     {
         // Put your initialization logic here
         Logger.LogInfo($"Plugin {Name} ({Id}) has loaded!");
+    }
+    private void OnRoomReload(Scene room, LoadSceneMode mode)
+    {
+        if (room.name == "Shadow_23")
+        {
+            RemoveObject(room, "bay_one_way_blocker");
+        }
+        else if (room.name == "Bay_04")
+        {
+            RemoveObject(room, "One Way Wall");
+        }
     }
 }
