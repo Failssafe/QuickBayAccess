@@ -1,14 +1,14 @@
 using BepInEx;
 
-namespace SSTemplate;
+namespace QuickBayAccess;
 
 // TODO - adjust the plugin guid as needed
-[BepInAutoPlugin(id: "io.github.failssafe.sstemplate")]
-public partial class SSTemplatePlugin : BaseUnityPlugin
+[BepInAutoPlugin(id: "io.github.failssafe.quickbayaccess")]
+public partial class QuickBayAccessPlugin : BaseUnityPlugin
 {
     private void Awake()
     {
         // Put your initialization logic here
-        Logger.LogInfo($"Plugin {Name} ({Id}) has loaded!");
+        Logger.LogInfo($"Plugin QuickBayAccess (v0.1) has loaded!");
     }
 }
