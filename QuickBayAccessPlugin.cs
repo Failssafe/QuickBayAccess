@@ -38,6 +38,6 @@ public partial class QuickBayAccessPlugin : BaseUnityPlugin
                 }
             }
         }
-        Logger.LogInfo($"{room.name}: removed {removed} '{targetName}'")
+        Logger.LogInfo($"{room.name}: removed {removed} '{targetName}'");
     }
 }
