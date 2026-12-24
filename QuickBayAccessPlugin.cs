@@ -26,7 +26,6 @@ public partial class QuickBayAccessPlugin : BaseUnityPlugin
     }
     private void RemoveObject(Scene room, string targetName)
     {
-        int removed =0;
         foreach (GameObject root in room.GetRootGameObjects())
         {
             foreach (Transform item in root.GetComponentsInChildren<Transform>(true))
