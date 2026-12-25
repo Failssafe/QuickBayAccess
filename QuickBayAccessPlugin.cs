@@ -4,7 +4,7 @@ using UnityEngine.SceneManagement;
 
 namespace QuickBayAccess;
 
-[BepInAutoPlugin(id: "failssafe.quickbayaccess")]
+[BepInAutoPlugin(id: "io.github.failssafe.quickbayaccess")]
 public partial class QuickBayAccessPlugin : BaseUnityPlugin
 {
     private void Awake()
